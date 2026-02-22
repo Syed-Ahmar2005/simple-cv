@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmar's CV</title>
+    <link rel="stylesheet" href="cv.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <div class="cv-container">
+      <header>
+        <h1 id="name">Syed Ahmar Ali Shah</h1>
+        <p id="title">Computer Science Student</p>
+        <button onclick="changeTheme()">Change Theme</button>
+      </header>
+
+      <section>
+        <h2>About Me</h2>
+        <p id="about">
+          I am a passionate Computer Science student who loves programming,
+          problem-solving, and building modern web applications.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <ul>
+          <li>
+            Bachelor of Science in Computer Science (BSCS) – Hazara University
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <ul id="skills-list">
+          <li>HTML, CSS, JavaScript</li>
+          <li>Python, C++</li>
+          <li>Problem Solving</li>
+        </ul>
+        <input type="text" id="new-skill" placeholder="Add new skill" />
+        <button onclick="addSkill()">Add Skill</button>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>Email: ahmar@example.com</p>
+        <p>LinkedIn: linkedin.com/in/ahmar</p>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
